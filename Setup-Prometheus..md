@@ -8,9 +8,7 @@
 - ### Step1- sudo nano prometheus.yml
 
 - ### Step2- Sample yml file is below and different components are explained as well.
-
-![](https://raw.githubusercontent.com/wiki/asking28/resource_monitoring/as.png)
-
+![](https://raw.githubusercontent.com/wiki/asking28/resource_monitoring/la.jpg)
 - **global:**  Global configurations.
 - **alerting:** Alertmanager configuration
 - **rule_files:** Load rules once and periodically evaluate them according to the global 'evaluation_interval'.
