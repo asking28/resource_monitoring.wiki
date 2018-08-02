@@ -9,7 +9,7 @@
 
 - ### Step2- Sample yml file is below and different components are explained as well.
 
-![](file:///C:/Users/Abhishek%20Singh/Downloads/image%20(1).png)
+![](https://raw.githubusercontent.com/wiki/asking28/resource_monitoring/as.png)
 
 - **global:**  Global configurations.
 - **alerting:** Alertmanager configuration
